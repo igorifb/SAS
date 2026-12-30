@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_myclass_subset",
+  "source_file": "Code Essentials SAS Programming.sas",
+  "source_blob_sha": "0ad8e7dd9ce79e38b8df2e651c0ba3393332953d",
+  "source_commit": "0b626ec5af2e5f0f4f86b7f1d036fe4e63b89935",
+  "notes": "Subsets SASHELP.CLASS with WHERE Age>=15 and DROP; script unchanged."
+}
