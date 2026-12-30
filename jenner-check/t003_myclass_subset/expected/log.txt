@@ -1,0 +1,19 @@
+1          options obs=100; /* cap input rows for the captured run */
+NOTE: Option OBS changed to 100.
+2
+3          data myclass;
+4          	set sashelp.class;
+5          	where Age >=15;
+6          	*keep Name Age Height;*Retorna apenas esses campos;
+7          	drop Sex Weight;
+8          	*Retorna todas as colunas exceto Sex e Weight;
+9          run;
+
+NOTE: There were 4 observations read from the data set SASHELP.CLASS.
+      WHERE Age>=15;
+NOTE: The data set WORK.MYCLASS has 4 observations and 3 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+

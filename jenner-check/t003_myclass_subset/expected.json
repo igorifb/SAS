@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-12-30T08:00:00Z",
+  "_captured_run_id": "r_6210564991204c76a211de01cbcbcecd",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.MYCLASS has 4 observations and 3 variables.",
+    "NOTE: DATA statement used (Total process time):"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
